@@ -2,12 +2,9 @@
 This project focuses on automatic face mask detection using a Convolutional Neural Network (CNN).  
 The model classifies facial images into two categories: **WithMask** and **WithoutMask**, contributing to public health monitoring and safety systems.
 
----
 
 ## 🎯 Objective
 To develop an image classification model capable of accurately detecting whether a person is wearing a face mask or not.
-
----
 
 ## 🧠 Technologies Used
 - Python  
@@ -16,7 +13,6 @@ To develop an image classification model capable of accurately detecting whether
 - NumPy, OpenCV  
 - Matplotlib, Scikit-learn  
 
----
 
 ## 📂 Dataset
 - **Face Mask Dataset** (~12,000 images)
@@ -29,7 +25,7 @@ To develop an image classification model capable of accurately detecting whether
   - Testing
 - Images resized to **64×64 RGB**
 
----
+
 
 ## ⚙️ Data Preprocessing
 - Image resizing to 64×64 pixels  
@@ -40,7 +36,7 @@ To develop an image classification model capable of accurately detecting whether
   - Zoom
 - Performance optimization using cache and prefetch
 
----
+
 
 ## 🏗️ CNN Architecture
 - Conv2D → ReLU → Batch Normalization → MaxPooling → Dropout (3 blocks)
@@ -48,7 +44,7 @@ To develop an image classification model capable of accurately detecting whether
 - Fully connected layers with Sigmoid output  
 - Total parameters: ~1.14M  
 
----
+
 
 ## 🚀 Model Training
 - Loss function: Binary Crossentropy  
@@ -59,7 +55,7 @@ To develop an image classification model capable of accurately detecting whether
   - ReduceLROnPlateau
   - ModelCheckpoint  
 
----
+
 
 ## 📊 Model Performance
 - **Accuracy:** 98%  
@@ -67,7 +63,7 @@ To develop an image classification model capable of accurately detecting whether
 - **AUC-ROC:** 1.00  
 - Very low misclassification rate based on confusion matrix
 
----
+
 
 ## 🧪 Testing
 The trained model was tested on random unseen images and produced high-confidence predictions for both classes (*WithMask* / *WithoutMask*).
@@ -79,13 +75,13 @@ The trained model was tested on random unseen images and produced high-confidenc
 - `report.pdf` → Detailed academic project report  
 - `README.md` → Project documentation  
 
----
+
 
 ## ✅ Conclusion
 The CNN model demonstrates excellent performance and robustness for face mask detection.  
 Future work may include testing on real-time video streams and more diverse datasets.
 
----
+
 
 ## 👩‍💻 Authors
 - Menai Mariem  
